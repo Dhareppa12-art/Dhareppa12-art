@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Dhareppa Bistagond 👋
 
-<!--
-**Dhareppa12-art/Dhareppa12-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Java Backend Developer | Software Engineer
 
-Here are some ideas to get you started:
+Software Engineer with nearly 4 years of professional experience in software development, fintech, capital markets, real-time trading systems, payment platforms, and application development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Technical Skills
+
+- **Languages:** Java, JavaScript, TypeScript, Python
+- **Backend:** Spring Boot, Node.js, Express.js, REST APIs
+- **Frontend:** Angular
+- **Databases:** MySQL, MongoDB, Redis
+- **Tools & Platforms:** Git, GitHub, GitLab, Docker, AWS, Linux
+
+### 💼 Professional Interests
+
+- Backend Development
+- Microservices Architecture
+- REST API Development
+- Scalable System Design
+- Real-time Trading Systems
+
+### 📚 Currently Learning
+
+- Data Structures and Algorithms using Java
+- Advanced Java
+- Spring Boot
+- Low-Level and High-Level System Design
+
+### 🔗 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/dhareppa-bistagond)
+- [GitHub](https://github.com/Dhareppa12-art)
+
+---
+
+⭐ Thanks for visiting my GitHub profile!
