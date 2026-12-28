@@ -19,6 +19,7 @@ Software Engineer with nearly 4 years of professional experience in software dev
 - REST API Development
 - Scalable System Design
 - Real-time Trading Systems
+- Distributed Systems
 
 ### 📚 Currently Learning
 
@@ -26,13 +27,17 @@ Software Engineer with nearly 4 years of professional experience in software dev
 - Advanced Java
 - Spring Boot
 - Low-Level and High-Level System Design
-
+- Cloud Computing with AWS
+- Competitive Programming
 
 ### 🔗 Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/dhareppa-bistagond)
 - [GitHub](https://github.com/Dhareppa12-art)
 - [LeetCode](https://leetcode.com/u/Dhareppa/)
+- [NeetCode](https://neetcode.io/)
+- [Codeforces](https://codeforces.com/profile/Dhareppa)
+- [CodeChef](https://www.codechef.com/users/apt_time_36)
 
 ---
 
