@@ -1,4 +1,4 @@
-# Hi, I'm Dhareppa Bistagond 👋
+# Hi, I'm Dhareppa Bistagond
 
 ### Java Backend Developer | Software Engineer
 
